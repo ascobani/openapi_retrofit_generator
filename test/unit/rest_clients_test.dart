@@ -270,6 +270,13 @@ abstract class ClassNameClient {
             returnType: null,
             parameters: [],
           ),
+          UniversalRequest(
+            name: 'queryRequest',
+            requestType: HttpRequestType.query,
+            route: '/',
+            returnType: null,
+            parameters: [],
+          ),
         ],
       );
       const fillController = FillController(
@@ -313,6 +320,9 @@ abstract class ClassNameClient {
 
   @TRACE('/')
   Future<void> traceRequest();
+
+  @QUERY('/')
+  Future<void> queryRequest();
 }
 ''';
       expect(filledContent.content, expectedContents);
