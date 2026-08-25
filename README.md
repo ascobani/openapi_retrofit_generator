@@ -35,14 +35,14 @@ Add to your `pubspec.yaml`:
 ```yaml
 dependencies:
   dio: ^5.9.0
-  retrofit: ^4.9.0
+  retrofit: ^4.10.0
   json_annotation: ^4.9.0
 
 dev_dependencies:
   openapi_retrofit_generator: ^2.0.0
   build_runner: ^2.10.0
   json_serializable: ^6.11.0
-  retrofit_generator: ^10.1.0
+  retrofit_generator: ^10.2.9
 ```
 
 ### 2. Configure

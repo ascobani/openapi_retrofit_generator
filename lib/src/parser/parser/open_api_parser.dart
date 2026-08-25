@@ -800,10 +800,15 @@ class OpenApiParser {
             }
           }
 
+          final requestType = HttpRequestType.fromString(key);
+          if (requestType == null) {
+            return;
+          }
+
           final request = UniversalRequest(
             name: requestName,
             description: description,
-            requestType: HttpRequestType.fromString(key)!,
+            requestType: requestType,
             route: path,
             contentType: resultContentType,
             returnType: returnType,

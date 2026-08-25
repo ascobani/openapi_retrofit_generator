@@ -110,7 +110,10 @@ enum HttpRequestType {
   options,
 
   /// TRACE
-  trace;
+  trace,
+
+  /// QUERY (RFC 10008)
+  query;
 
   /// Constructor for [HttpRequestType]
   const HttpRequestType();
